@@ -7,7 +7,7 @@ Extract MediaInfo data from video strips in the Blender Video Sequencer.
 * Download MediaInfo Command Line(CLI) for your OS [here](https://mediaarea.net/en/MediaInfo/Download).
 * Unpack it.
 
-* In Blender install [MediaInfoExtractor.py](https://github.com/tin2tin/MediaInfoExtractor/blob/master/MediaInfoExtractor.py) trough User Preferences > Add-ons > Install Add-on from file...
+* In Blender install [MediaInfoExtractor.py](https://github.com/tin2tin/MediaInfoExtractor/raw/master/MediaInfoExtractor.py) trough User Preferences > Add-ons > Install Add-on from file...
 * In the add-on preferences, select the folder button to open file browser.
 * Uncheck 'Relative Paths' and locate MediaInfo.exe where you unpacked it.
 * A button will be added to VSE strip editor > Properties > Edit Strip (Panel): Match Strips
